@@ -1,1 +1,33 @@
-Test
+# Starting situation
+To see where we're going, you need to see where you come from ; here you are : 
+* Using ClipBucket [4.2 RC1](https://github.com/arslancb/clipbucket/releases/tag/4974) _(Latest official release, released on 2019-01-31)_ without any specific issue relative to your system configuration
+* Using PHP 5.6.X _(Latest PHP version compatible with ClipBucket [4.2 RC1](https://github.com/arslancb/clipbucket/releases/tag/4974), discontinued since 2019-01-10)_
+* You want to upgrade ClipBucket to [5.X](https://github.com/MacWarrior/clipbucket-v5) ! 😄
+
+# First situation : Upgrading your installation
+1. Make a full backup of your DB
+2. Make a full copy of your website
+3. Replace existing Clipbucket directory with [latest release](https://github.com/MacWarrior/clipbucket-v5/releases) or a [git clone](https://github.com/MacWarrior/clipbucket-v5.git) of this repository
+4. Replace _/upload/files/_ directory with your old one
+5. Copy your old _/upload/includes/**dbconnect.php**_ to new _/upload/includes/**config.php**_
+6. Create new directores _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
+7. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
+8. Manually apply /upload/cb_install/sql/upgrade_from_original.sql on your DB after replacing `{tbl_prefix}` with your own prefix
+9. Upgrade your PHP to 7.0+
+
+Optionnal : 
+* Remove php-imagick
+* Remove gpac
+* Remove flvtool2
+
+# Second situation : Make a new installation
+1. Make a full backup of your DB
+2. Use [easy installation script](https://github.com/MacWarrior/clipbucket-v5/tree/master/utils)
+3. Replace _/upload/files/_ directory with your old one
+4. Create new directores _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
+5. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
+6. Restore clipbucket DB with your backup
+7. Manually apply /upload/cb_install/sql/upgrade_from_original.sql on your DB after replacing `{tbl_prefix}` with your own prefix
+
+# Finally
+Welcome aboard adventurer !
