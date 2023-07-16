@@ -10,7 +10,7 @@ To see where we're going, you need to see where you come from ; here you are :
 3. Replace existing Clipbucket directory with [latest release](https://github.com/MacWarrior/clipbucket-v5/releases) or a [git clone](https://github.com/MacWarrior/clipbucket-v5.git) of this repository
 4. Replace _/upload/files/_ directory with your old one
 5. Copy your old _/upload/includes/**dbconnect.php**_ to new _/upload/includes/**config.php**_
-6. Create new directores _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
+6. Create new directories _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
 7. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
 8. Manually apply /upload/cb_install/sql/upgrade_from_original.sql on your DB after replacing `{tbl_prefix}` with your own prefix
 9. Upgrade your PHP to 7.0+
@@ -24,7 +24,7 @@ Optionnal :
 1. Make a full backup of your DB
 2. Use [easy installation script](https://github.com/MacWarrior/clipbucket-v5/tree/master/utils)
 3. Replace _/upload/files/_ directory with your old one
-4. Create new directores _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
+4. Create new directories _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
 5. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
 6. Restore clipbucket DB with your backup
 7. Manually apply /upload/cb_install/sql/upgrade_from_original.sql on your DB after replacing `{tbl_prefix}` with your own prefix
