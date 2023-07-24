@@ -9,12 +9,13 @@ To see where we're going, you need to see where you come from ; here you are :
 2. Make a full copy of your website
 3. Upgrade your PHP to 7.0+ **(8.0+ recommended)**
 4. Replace existing Clipbucket directory with [latest release](https://github.com/MacWarrior/clipbucket-v5/releases) or a [git clone](https://github.com/MacWarrior/clipbucket-v5.git) of this repository<br/>
-**For now, git clone and usage of latest release (5.5.0-X) is more than recommanded**
+**For now, git clone and usage of latest release (5.5.0-X) is more than recommended**
 5. Replace _/upload/files/_ directory with your old one
-6. Copy your old _/upload/includes/**dbconnect.php**_ to new _/upload/includes/**config.php**_
-7. Create new directories _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
-8. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
-9. Login on /admin_area/login.php and then follow DB update instructions
+6. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
+7. Copy your old _/upload/includes/**dbconnect.php**_ to new _/upload/includes/**config.php**_
+8. Create new directories _/upload/files/avatars/_ , _/upload/files/cover_photos/_ and _/upload/files/logos/_ (With correct chmod and chown !)
+9. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
+10. Login on /admin_area/login.php and then follow DB update instructions
 
 Optionnal : 
 * Remove php-imagick
