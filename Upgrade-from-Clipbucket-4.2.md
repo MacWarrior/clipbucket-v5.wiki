@@ -8,7 +8,7 @@ To see where we're going, you need to see where you come from ; here you are :
 1. Make a full backup of your DB
 2. Make a full copy of your website
 3. Upgrade your PHP to 7.0+ **(8.0+ recommended)**
-4. Replace existing Clipbucket directory with [latest release](https://github.com/MacWarrior/clipbucket-v5/releases) or a [git clone](https://github.com/MacWarrior/clipbucket-v5.git) of this repository
+4. Replace existing Clipbucket directory with [latest release](https://github.com/MacWarrior/clipbucket-v5/releases) or a [git clone](https://github.com/MacWarrior/clipbucket-v5.git) of this repository<br/>
 **For now, git clone and usage of latest release (5.5.0-X) is more than recommanded**
 5. Replace _/upload/files/_ directory with your old one
 6. Copy your old _/upload/includes/**dbconnect.php**_ to new _/upload/includes/**config.php**_
