@@ -10,7 +10,7 @@ To see where we're going, you need to see where you come from ; here you are :
 3. Upgrade your PHP to 7.0+ **(8.0+ recommended)**
 4. Upgrade your MySQL to 5.6+ **(MariaDB 10.3+ recommended)**
 5. Replace existing Clipbucket directory with [latest release](https://github.com/MacWarrior/clipbucket-v5/releases) or a [git clone](https://github.com/MacWarrior/clipbucket-v5.git) of this repository<br/>
-**For now, git clone and usage of latest release (5.5.0-X) is more than recommended**
+**For now, git clone and usage of latest release (5.5.1-X) is more than recommended**
 6. Replace _/upload/files/_ directory with your old one
 7. Move all files from old _/upload/images/avatars/*_ to new _/upload/files/avatars/_ except _no_avatar*_ files
 8. Copy your old _/upload/includes/**dbconnect.php**_ to new _/upload/includes/**config.php**_
