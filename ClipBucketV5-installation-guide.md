@@ -23,6 +23,7 @@ Easy installation scripts are available for :
 # Nginx
 When using Nginx, you have to specify Vhost rules ; here is our default vhost :
 `
+
 server {
     listen 80;
     server_name YOUR_DOMAIN_NAME;
