@@ -22,7 +22,7 @@ Easy installation scripts are available for :
 
 # Nginx
 When using Nginx, you have to specify Vhost rules ; here is our default vhost :
-`server {
+`server \{
     listen 80;
     server_name YOUR_DOMAIN_NAME;
     root YOUR_INSTALL_PATH;
